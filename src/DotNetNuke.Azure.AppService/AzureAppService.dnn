@@ -1,6 +1,6 @@
 ﻿<dotnetnuke type="Package" version="5.0">
   <packages>
-    <package name="AzureAppServiceAdapter" type="Library" version="01.00.03">
+    <package name="AzureAppServiceAdapter" type="Library" version="01.01.00">
       <friendlyName>DNN Azure App Service adapter</friendlyName>
       <description>
         The DNN Azure App Service adapter is an adapter for DNN Platform to adapt scheduled tasks and other DNN utilities to Azure App Service.
@@ -56,6 +56,62 @@
                     <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
                       <assemblyIdentity name="Azure.Core" publicKeyToken="92742159e12e44c8" />
                       <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="1.38.0.0" />
+                    </dependentAssembly>
+                  </node>
+                  <!-- Keep host redirects aligned with the assemblies shipped by this module. -->
+                  <node path="/configuration/runtime/ab:assemblyBinding"
+                        action="update"
+                        collision="overwrite"
+                        targetpath="/configuration/runtime/ab:assemblyBinding/ab:dependentAssembly[ab:assemblyIdentity/@name='System.Diagnostics.DiagnosticSource'][ab:assemblyIdentity/@publicKeyToken='cc7b13ffcd2ddd51']"
+                        nameSpace="urn:schemas-microsoft-com:asm.v1"
+                        nameSpacePrefix="ab">
+                    <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
+                      <assemblyIdentity name="System.Diagnostics.DiagnosticSource" publicKeyToken="cc7b13ffcd2ddd51" />
+                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="6.0.0.1" />
+                    </dependentAssembly>
+                  </node>
+                  <node path="/configuration/runtime/ab:assemblyBinding"
+                        action="update"
+                        collision="overwrite"
+                        targetpath="/configuration/runtime/ab:assemblyBinding/ab:dependentAssembly[ab:assemblyIdentity/@name='System.Memory'][ab:assemblyIdentity/@publicKeyToken='cc7b13ffcd2ddd51']"
+                        nameSpace="urn:schemas-microsoft-com:asm.v1"
+                        nameSpacePrefix="ab">
+                    <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
+                      <assemblyIdentity name="System.Memory" publicKeyToken="cc7b13ffcd2ddd51" />
+                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="4.0.1.1" />
+                    </dependentAssembly>
+                  </node>
+                  <node path="/configuration/runtime/ab:assemblyBinding"
+                        action="update"
+                        collision="overwrite"
+                        targetpath="/configuration/runtime/ab:assemblyBinding/ab:dependentAssembly[ab:assemblyIdentity/@name='System.Memory.Data'][ab:assemblyIdentity/@publicKeyToken='cc7b13ffcd2ddd51']"
+                        nameSpace="urn:schemas-microsoft-com:asm.v1"
+                        nameSpacePrefix="ab">
+                    <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
+                      <assemblyIdentity name="System.Memory.Data" publicKeyToken="cc7b13ffcd2ddd51" />
+                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="1.0.2.0" />
+                    </dependentAssembly>
+                  </node>
+                  <node path="/configuration/runtime/ab:assemblyBinding"
+                        action="update"
+                        collision="overwrite"
+                        targetpath="/configuration/runtime/ab:assemblyBinding/ab:dependentAssembly[ab:assemblyIdentity/@name='System.Runtime.CompilerServices.Unsafe'][ab:assemblyIdentity/@publicKeyToken='b03f5f7f11d50a3a']"
+                        nameSpace="urn:schemas-microsoft-com:asm.v1"
+                        nameSpacePrefix="ab">
+                    <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
+                      <assemblyIdentity name="System.Runtime.CompilerServices.Unsafe" publicKeyToken="b03f5f7f11d50a3a" />
+                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="6.0.0.0" />
+                    </dependentAssembly>
+                  </node>
+                  <node path="/configuration/runtime/ab:assemblyBinding"
+                        action="update"
+                        collision="overwrite"
+                        targetpath="/configuration/runtime/ab:assemblyBinding/ab:dependentAssembly[ab:assemblyIdentity/@name='System.Threading.Tasks.Extensions'][ab:assemblyIdentity/@publicKeyToken='cc7b13ffcd2ddd51']"
+                        nameSpace="urn:schemas-microsoft-com:asm.v1"
+                        nameSpacePrefix="ab">
+                    <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
+                      <assemblyIdentity name="System.Threading.Tasks.Extensions" publicKeyToken="cc7b13ffcd2ddd51" />
+                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="4.2.0.1" />
                     </dependentAssembly>
                   </node>
                 </nodes>
@@ -124,6 +180,10 @@
             <assembly>
               <path>bin</path>
               <name>System.Diagnostics.DiagnosticSource.dll</name>
+            </assembly>
+            <assembly>
+              <path>bin</path>
+              <name>System.Memory.dll</name>
             </assembly>
             <assembly>
               <path>bin</path>
