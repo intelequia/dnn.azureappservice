@@ -1,6 +1,6 @@
 ﻿<dotnetnuke type="Package" version="5.0">
   <packages>
-    <package name="AzureAppServiceAdapter" type="Library" version="01.01.00">
+    <package name="AzureAppServiceAdapter" type="Library" version="01.01.01">
       <friendlyName>DNN Azure App Service adapter</friendlyName>
       <description>
         The DNN Azure App Service adapter is an adapter for DNN Platform to adapt scheduled tasks and other DNN utilities to Azure App Service.
@@ -67,7 +67,7 @@
                         nameSpacePrefix="ab">
                     <dependentAssembly xmlns="urn:schemas-microsoft-com:asm.v1">
                       <assemblyIdentity name="System.Diagnostics.DiagnosticSource" publicKeyToken="cc7b13ffcd2ddd51" />
-                      <bindingRedirect oldVersion="0.0.0.0-32767.32767.32767.32767" newVersion="6.0.0.1" />
+                      <bindingRedirect oldVersion="0.0.0.0-6.0.0.2" newVersion="6.0.0.2" />
                     </dependentAssembly>
                   </node>
                   <node path="/configuration/runtime/ab:assemblyBinding"
