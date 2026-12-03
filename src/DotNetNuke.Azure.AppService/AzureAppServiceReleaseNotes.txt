@@ -1,6 +1,12 @@
 ﻿<p style="margin: 0"><b>DNN Azure App Service adapter</b></p>
 <p style="margin: 0"><a href="http://intelequia.com" target="_new">Intelequia Software Solutions</a><br /><a href="mailto:info@intelequia.com">info@intelequia.com</a></p>
 <p style="margin: 0"><strong>About the DNN Azure App Service Adapter</strong></p>
+<p style="margin: 0"><b>Version 01.01.01</b></p>
+<p style="margin: 0">Updated System.Diagnostics.DiagnosticSource to 6.0.2 to match the host assembly version.</p>
+<p style="margin: 0"><b>Version 01.01.00</b></p>
+<p style="margin: 0">Updated host binding redirects for the module's runtime dependencies.</p>
+<p style="margin: 0"><b>Version 01.00.04</b></p>
+<p style="margin: 0">Included the referenced System.Memory.dll dependency in the install package.</p>
 <p style="margin: 0"><b>Version 01.00.03</b></p>
 <p style="margin: 0">Migrated from deprecated Microsoft.Azure.ServiceBus v3.3.0 to Azure.Messaging.ServiceBus v7.17.5. Microsoft.Azure.ServiceBus is being retired on 30 September 2026.</p>
 <p style="margin: 0"><b>Version 01.00.02</b></p>
